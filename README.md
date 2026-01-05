@@ -1,4 +1,7 @@
-![PortSwigger Web Security Academy Logo](web-security-academy-logo.svg){style="display:block;margin:0 auto"}
+<p align="center">
+  <img src="web-security-academy-logo.svg" alt="PortSwigger Web Security Academy Logo"/>
+</p>
+
 # PortSwigger Labs: My Learning Journey
 This repository serves as my personal progress log for the PortSwigger Web Security Academy, documenting my path through web security learning. Rather than listing every step for every lab, I focus on specific technical insights, the tools I used, and the scripts I developed.
 
